@@ -8,6 +8,6 @@
  */
 window.QUIZ_SUBJECT_FILES = [
   "data/cnxhkh.js",
-  // "data/kinh-te-du-lich.js",
+  "data/kinh-te-du-lich-1.js",
   // "data/phap-luat-dai-cuong.js",
 ];
