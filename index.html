@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz Ôn Thi Kết Thúc Học Phần</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Top Header -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand" id="btn-home" title="Về trang chủ">
+        <span class="brand-logo">🎓</span>
+        <div>
+          <div class="brand-title">Ôn Thi Hub</div>
+          <div class="brand-sub">Ngân hàng câu hỏi đa môn học</div>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <button class="icon-btn" id="btn-sound" title="Bật/Tắt âm thanh">🔊</button>
+        <button class="icon-btn" id="btn-theme" title="Chuyển chế độ Sáng/Tối">🌙</button>
+        <button class="btn btn-outline btn-sm" id="btn-share">🔗 Chia sẻ</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="container" id="app">
+    <!-- Rendered dynamically by js/app.js -->
+    <div class="loading-box">
+      <div class="spinner"></div>
+      <p>Đang tải danh sách môn học...</p>
+    </div>
+  </main>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden"></div>
+
+  <!-- Modal (Share / Guide) -->
+  <div id="modal-backdrop" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="modal-title">Chia sẻ bộ đề</h3>
+        <button class="icon-btn" id="modal-close">✕</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Scripts: Registry + Core App -->
+  <script src="data/subjects-index.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
